@@ -34,6 +34,7 @@ export function useWebSocket(): UseWebSocketReturn {
         setPlayerId(msg.playerId);
         break;
       case 'room-joined':
+        setRoomCode(msg.roomCode);
         setPlayerId(msg.playerId);
         setLobbyPlayers(msg.players);
         break;

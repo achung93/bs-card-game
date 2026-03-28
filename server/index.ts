@@ -168,6 +168,7 @@ function handleMessage(ws: WebSocket, msg: ClientMessage) {
       clientRooms.set(ws, { roomCode: code, playerId });
       send(ws, {
         type: 'room-joined',
+        roomCode: code,
         playerId,
         players: room.players.map(p => ({ id: p.id, name: p.name, connected: p.connected })),
       });

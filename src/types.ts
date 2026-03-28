@@ -74,7 +74,7 @@ export type ClientMessage =
 // Server → Client messages
 export type ServerMessage =
   | { type: 'room-created'; roomCode: string; playerId: number }
-  | { type: 'room-joined'; playerId: number; players: LobbyPlayer[] }
+  | { type: 'room-joined'; roomCode: string; playerId: number; players: LobbyPlayer[] }
   | { type: 'lobby-update'; players: LobbyPlayer[] }
   | { type: 'game-state'; state: ClientGameState }
   | { type: 'error'; message: string };
